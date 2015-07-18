@@ -1,5 +1,5 @@
 ## Schedule
 
-| **Week** | **Reports and Tasks** | **Milestones and Deadlines **|
+| **Week** | **Reports** | **Milestones and Deadlines **|
 |:--------:|:---------------------:|:-----------------------------|
-| Week 01  |         Report 07/17  | *Init* |
+| Week 01  | Report 07/17  | *Init* |
